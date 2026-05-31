@@ -5,16 +5,18 @@
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0"
   },
-  "dependencies": {
-    "@tailwindcss/postcss": "latest",
-    "@vitejs/plugin-react": "latest",
-    "vite": "latest",
-    "react": "latest",
-    "react-dom": "latest",
-    "framer-motion": "latest",
-    "lucide-react": "latest",
-    "tailwindcss": "latest",
-    "postcss": "latest"
+  "engines": {
+    "node": "22.x"
   },
-  "devDependencies": {}
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.17",
+    "@vitejs/plugin-react": "^5.1.1",
+    "vite": "^7.2.4",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "framer-motion": "^12.23.24",
+    "lucide-react": "^0.468.0",
+    "tailwindcss": "^4.1.17",
+    "postcss": "^8.5.6"
+  }
 }
